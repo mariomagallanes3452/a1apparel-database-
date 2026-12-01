@@ -87,4 +87,139 @@ Key relationships include:
 - Sales associates process in-store transactions.
 - Customers can enter raffles for product releases.
 
+Database Design
+
+Technologies
+- SQLite
+- SQL
+- HTML/CSS/JavaScript
+  
+Database Highlights
+- Primary Keys and Foreign Keys used throughout the schema
+- CHECK constraints for data validation
+- UNIQUE constraints to prevent duplicate data
+- Views created for reporting: 
+- v_store_revenue
+- v_associate_performance
+
+
+Website Features
+The web application provides an interactive interface for managing business operations.
+Dashboard
+
+Displays:
+- Total stores
+- Total customers
+- Total orders
+- Revenue metrics
+- Low inventory counts
+  
+Inventory
+- View inventory by store
+- Filter low-stock products
+- Monitor product quantities
+  
+Customers
+- Add new customers
+- Validate customer information
+- View customer records
+  
+New Sale
+- Create new sales transactions
+- Verify inventory availability
+- Enforce business rules for associates and store locations
+  
+Raffles
+- View active raffles
+- Enter customers into raffles
+- Prevent duplicate raffle entries
+  
+Reports
+- Displays all required project SQL reports
+- Shows query results directly through the interface
+
+
+SQL Queries Implemented
+Query 1
+Low-stock sneaker inventory report.
+
+Query 2
+Store revenue, order count, and average order value.
+
+Query 3
+Top-selling products and revenue generated.
+
+Query 4
+Customers who both purchased products and entered raffles.
+
+Query 5
+Marketing contact list from online orders and raffle participants.
+
+Query 6
+Most popular raffles based on entry counts.
+
+Query 7
+Comparison of online versus physical store sales performance.
+
+Query 8
+Vendor shipment statistics.
+
+Query 9
+Sales associate performance metrics.
+
+Query 10
+Customers who entered raffles but never completed a purchase.
+
+
+Installation & Setup
+
+Requirements
+- SQLite
+- Modern web browser
+Database Setup
+
+1. Create the database.
+2. Execute the schema file:proj_cre.sql
+3. Insert sample data:proj_ins.sql
+4. Execute the query file if desired:proj_qeu.sql
+
+Website Setup
+1. Download the website files.
+2. Open the HTML file in a web browser.
+   
+OR
+
+1. Host the project using a local development server.
+
+
+Project Structure
+A1-Apparel/
+│
+├── proj_cre.sql          # Database schema
+├── proj_ins.sql          # Sample data
+├── proj_qeu.sql          # SQL queries
+├── ERD.png               # Entity Relationship Diagram
+├── A1Apparel_Website.html
+└── README.md
+
+
+Team Contributions
+
+Phillip Kinara
+- Developed the SQL reporting queries
+- Designed PPT Slides
+- Made ERD
+  
+Jarius Kupualor
+- Created the A1 Apparel Website
+- Tested and created Website demo
+  
+Mario Magallanes
+- Created the SQL
+- Implemented schema structure
+- Developed all queries
+
+Conclusion
+A1 Apparel demonstrates the practical application of database design, SQL development, and web integration within a retail business environment. The project combines data management, reporting, and user interaction into a unified retail management platform capable of supporting both physical and online storefront operations.
+
 
