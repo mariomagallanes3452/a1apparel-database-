@@ -209,15 +209,18 @@ Phillip Kinara
 - Developed the SQL reporting queries
 - Designed PPT Slides
 - Made ERD
+- worked on slides 
   
 Jarius Kupualor
 - Created the A1 Apparel Website
 - Tested and created Website demo
+- worked on slides 
   
 Mario Magallanes
 - Created the SQL
 - Implemented schema structure
 - Developed all queries
+- worked on slides 
 
 Conclusion
 A1 Apparel demonstrates the practical application of database design, SQL development, and web integration within a retail business environment. The project combines data management, reporting, and user interaction into a unified retail management platform capable of supporting both physical and online storefront operations.
