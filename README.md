@@ -54,3 +54,37 @@ Reporting & Analytics
 - Customer participation tracking
 - Employee performance reporting
 
+
+Entity Relationship Diagram (ERD)
+The database design consists of multiple related entities that model the operations of a retail clothing business.
+
+Major entities include:
+- Store
+- PhysicalStore
+- OnlineStore
+- Product
+- ProductCategory
+- ProductSize
+- Inventory
+- Vendor
+- Shipment
+- ShipmentItem
+- Customer
+- Orders
+- OrderItem
+- SalesAssociate
+- SalesTransaction
+- Raffle
+- RaffleEntry
+  
+Key relationships include:
+- A Store may be a PhysicalStore or OnlineStore.
+- Products belong to Categories and Vendors.
+- Products can have multiple available sizes.
+- Physical stores maintain inventory.
+- Customers place orders.
+- Orders contain one or more order items.
+- Sales associates process in-store transactions.
+- Customers can enter raffles for product releases.
+
+
